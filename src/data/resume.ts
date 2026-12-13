@@ -4,113 +4,142 @@
 // ─────────────────────────────────────────────────────────────
 
 export const profile = {
-  name: 'Rawan Mostafa',
-  title: 'Front-End Developer',
+  name: 'Rowan Mostafa',
+  title: 'Full-Stack Developer',
   email: 'rowan.mostafa2005@gmail.com',
-  location: 'Cairo, Egypt',
+  location: 'Maadi, Cairo, Egypt',
   github: 'https://github.com/ronymostafa2005',
-  linkedin: '', // TODO: add your LinkedIn profile URL
+  linkedin: 'https://www.linkedin.com/in/rowan-mostafa-547038302/',
   summary:
-    'Front-End Developer with 3+ years of experience building modern, performant web applications with React.js, Next.js and TypeScript. Proven track record shipping production platforms — from e-commerce with payment gateways to government-scale coordination tools. Passionate about clean architecture, accessibility and pixel-perfect, responsive interfaces.',
+    'Full-Stack Developer with 3+ years of professional experience building web applications, dashboards and cross-platform mobile apps. Strong front-end core in React.js, Next.js, TypeScript and React Native. On the back end, builds REST APIs with ASP.NET Core (.NET 9, Entity Framework Core, SQL Server) and Node.js (Express, MongoDB), including JWT/OAuth authentication and role-based access. Delivers bilingual Arabic (RTL) / English products and works closely with designers and back-end teams in Agile environments.',
 };
 
 export const skillGroups = [
   {
-    title: 'Core',
-    items: ['React.js', 'Next.js', 'TypeScript', 'JavaScript (ES6+)', 'HTML5', 'CSS3'],
+    title: 'Front-End',
+    items: ['React.js', 'Next.js', 'TypeScript', 'JavaScript (ES6+)', 'Redux', 'TanStack Query', 'Tailwind CSS', 'Material-UI', 'Framer Motion', 'Three.js'],
   },
   {
-    title: 'Styling & UI',
-    items: ['Tailwind CSS', 'Sass', 'Bootstrap', 'Material-UI', 'Framer Motion'],
+    title: 'Mobile',
+    items: ['React Native'],
   },
   {
-    title: 'State & Data',
-    items: ['Redux', 'REST APIs', 'Chart.js', 'React Query basics'],
+    title: 'Back-End',
+    items: ['ASP.NET Core (.NET 9, C#)', 'Entity Framework Core', 'MediatR', 'FluentValidation', 'Node.js', 'Express.js', 'REST APIs', 'JWT & OAuth'],
   },
   {
-    title: 'Backend & Tools',
-    items: ['Node.js', '.NET (working knowledge)', 'SQL', 'Git & GitHub', 'Vercel', 'Figma'],
+    title: 'Data & Tools',
+    items: ['SQL Server', 'MongoDB', 'MySQL', 'PostgreSQL', 'Sanity CMS', 'xUnit', 'Git & GitHub', 'Vercel'],
   },
 ];
 
 export const experience = [
   {
-    company: 'MDARJ',
+    company: 'Vision Creation',
+    position: 'Full-Stack Developer',
+    period: 'Nov 2026 — Present',
+    location: 'Maadi, Cairo · Full-time',
+    bullets: [
+      'Build and maintain full-stack web applications with React.js, Next.js and TypeScript on the front end and Node.js services on the back end.',
+      'Turn requirements into software designs, REST API integrations and reusable, typed UI components.',
+    ],
+  },
+  {
+    company: 'Blink',
+    position: 'Full-Stack Developer',
+    period: 'Nov 2026 — Present',
+    location: 'Remote · Part-time',
+    bullets: [
+      'Develop full-stack features for web applications with React.js, Next.js and TypeScript.',
+      'Work with a distributed team on API integration, code reviews and releases.',
+    ],
+  },
+  {
+    company: 'GoStack Solutions',
     position: 'Front-End Developer',
-    period: '2025 — Present',
+    period: 'Jul 2026 — Nov 2026',
+    location: 'Cairo, Egypt · Full-time',
+    bullets: [
+      'Developed and maintained multi-tenant web applications, where each tenant has its own data, branding and permissions.',
+      'Built cross-platform mobile applications with React Native, including an LMS for educational platforms and Nota, a legal-services app for lawyers.',
+    ],
+  },
+  {
+    company: 'Freelance',
+    position: 'Full-Stack Developer',
+    period: 'Mar 2025 — Nov 2026',
+    location: 'Remote · clients in Egypt and Saudi Arabia',
+    bullets: [
+      'Demeter Green Earth API: ASP.NET Core 9 with clean architecture (Domain, Core, Service, Infrastructure, Presentation), 24 REST controllers, EF Core with SQL Server, MediatR and FluentValidation.',
+      'Secured it with JWT plus Google and LinkedIn sign-in, role- and permission-based authorization and CSRF protection; added Hangfire jobs, Serilog logging, health checks, Swagger/Scalar docs and xUnit + Moq tests.',
+      'Delivered client sites in Next.js and TypeScript: Boating.sa (bilingual yacht booking in Jeddah, Sanity CMS, Bókun), Demeter Green Earth, Gogi and B2B.',
+    ],
+  },
+  {
+    company: 'MDARJ',
+    position: 'Front-End Developer (React.js / Next.js)',
+    period: 'Jan 2025 — Nov 2026',
     location: 'Cairo, Egypt',
     bullets: [
-      'Building React.js / Next.js web applications and dashboards for production use.',
-      'Developed a comprehensive Islamic-knowledge platform with an AI chatbot for verifying Hadiths.',
-      'Built an interactive coordination web application for the Ministry of Hajj.',
-      'Delivered a dynamic internal-management platform used across departments.',
+      'Developed SaaS web applications and interactive dashboards with React.js and Next.js.',
+      'Built the chat interface of an AI chatbot platform for correcting and verifying Hadiths.',
+      'Built an interactive coordination web application for the Ministry of Hajj and an internal-management platform.',
+      'Implemented complex UI and state management with Redux and the Context API; took part in code reviews.',
     ],
   },
   {
     company: 'Code Plus / My Code',
     position: 'Front-End Developer',
-    period: '2024 — 2025',
-    location: 'Cairo, Egypt',
+    period: 'Jan 2023 — Jan 2025',
+    location: 'Remote (2023), then Cairo, Egypt',
     bullets: [
-      'Built and maintained React.js projects with interactive, reusable UI components.',
-      'Integrated complex forms, dynamic tables and chart-driven dashboards.',
-      'Applied modern UI/UX practices to measurably improve user experience.',
-    ],
-  },
-  {
-    company: 'My Code (Remote)',
-    position: 'Front-End Developer',
-    period: '2023 — 2024',
-    location: 'Cairo, Egypt',
-    bullets: [
-      'Developed responsive web applications with React.js and modern CSS.',
-      'Collaborated with a distributed team to integrate APIs and optimize performance.',
-      'Shipped multiple analytics and management dashboards.',
+      'Built responsive React.js applications, analytics dashboards and management systems with reusable components and custom hooks.',
+      'Developed validated forms (React Hook Form, Yup), data tables and charts (Chart.js, Recharts).',
+      'Optimized API calls and load times with lazy loading and code splitting.',
     ],
   },
   {
     company: 'Startup / Packing',
     position: 'Front-End Developer',
-    period: '2022 — 2023',
+    period: 'Jan 2022 — Jan 2023',
     location: 'Cairo, Egypt',
     bullets: [
-      'Created a full e-commerce platform for packaging products and sweets.',
-      'Implemented secure payment integration and real-time inventory management.',
-      'Ensured responsive, cross-device UX from mobile to desktop.',
+      'Created a full e-commerce platform for packaging products and sweets: catalogue, cart, checkout and payment gateway.',
+      'Developed inventory management with stock alerts and notifications.',
     ],
   },
 ];
 
 export const projects = [
   {
-    name: 'COZMATICS — Luxury Beauty',
-    tech: 'React.js · Next.js · Tailwind CSS · E-Commerce',
-    link: 'https://cozmatics-luxury-beauty.vercel.app/',
-    note: 'Haute beauté & clean cosmetics brand site with a premium shopping journey.',
+    name: 'Demeter Green Earth — Website & API',
+    tech: 'Next.js · TypeScript · ASP.NET Core 9 · EF Core · SQL Server',
+    link: 'https://green-earth-lemon.vercel.app/',
+    note: 'Corporate site plus a clean-architecture API with JWT/OAuth sign-in, role-based access and xUnit tests.',
   },
   {
-    name: 'NOIR KITCHEN',
-    tech: 'React.js · Next.js · Tailwind CSS · UI/UX',
-    link: 'https://cozmatics-luxury-beauty-h2sc.vercel.app/',
-    note: 'Chef-driven delivery brand with signature menu and dark premium food UX.',
+    name: 'Boating.sa — Yacht Booking',
+    tech: 'Next.js · TypeScript · Sanity CMS · next-intl · Bókun',
+    link: '#',
+    note: 'Bilingual Arabic (RTL) / English booking platform for boat trips in Jeddah.',
   },
   {
-    name: 'منصة الإسلام الشاملة — Islamic Knowledge Platform',
-    tech: 'Next.js · TypeScript · AI Chatbot · Tailwind CSS',
+    name: 'Gogi — AI Digital Menu',
+    tech: 'Next.js 16 · React 19 · Tailwind CSS v4 · TypeScript',
+    link: 'https://gogi-eight.vercel.app/',
+    note: 'Mobile-first restaurant menu with AI dish recommendations and smart combos.',
+  },
+  {
+    name: 'Devices Store (MERN)',
+    tech: 'Node.js · Express · MongoDB · JWT · React 19 · Three.js',
+    link: 'https://github.com/ronymostafa2005/backend--Devices-web',
+    note: 'Express REST API with MongoDB and JWT auth, consumed by a React front end with 3D product views.',
+  },
+  {
+    name: 'SERA — Islamic Platform',
+    tech: 'Next.js 15 · TypeScript · Gemini API',
     link: 'https://seraanabyy.vercel.app/',
-    note: 'AI-powered Hadith verification chatbot with extensive database integration.',
-  },
-  {
-    name: 'Startup Packing — E-Commerce',
-    tech: 'React.js · Redux · Payment Gateway · REST API',
-    link: 'https://newstartup-qlxo.vercel.app/',
-    note: 'Secure payments, real-time inventory and an admin dashboard.',
-  },
-  {
-    name: 'Analytics Dashboard',
-    tech: 'React.js · PrimeReact · Chart.js · Material-UI',
-    link: 'https://dashboard-2-gamma.vercel.app/dashboard',
-    note: 'Interactive charts with real-time data updates and customizable widgets.',
+    note: 'Quran recitations, lectures and an AI assistant for checking Hadiths.',
   },
 ];
 
@@ -131,5 +160,5 @@ export const education = [
 
 export const languages = [
   { name: 'Arabic', level: 'Native' },
-  { name: 'English', level: 'Professional working proficiency' },
+  { name: 'English', level: 'Upper Intermediate' },
 ];
