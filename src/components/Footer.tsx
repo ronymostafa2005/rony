@@ -1,13 +1,13 @@
 import { motion } from 'framer-motion';
-import { FaHeart, FaGithub, FaEnvelope, FaArrowUp } from 'react-icons/fa';
+import { FaHeart, FaGithub, FaLinkedin, FaEnvelope, FaArrowUp } from 'react-icons/fa';
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
 
   // Only render socials that point somewhere real.
-  // TODO: add your LinkedIn URL and it appears automatically.
   const socialLinks = [
     { icon: FaGithub, href: 'https://github.com/ronymostafa2005', label: 'GitHub' },
+    { icon: FaLinkedin, href: 'https://www.linkedin.com/in/rowan-mostafa-547038302/', label: 'LinkedIn' },
     { icon: FaEnvelope, href: 'mailto:rowan.mostafa2005@gmail.com', label: 'Email' },
   ].filter((s) => s.href);
 
@@ -43,7 +43,7 @@ const Footer = () => {
               whileHover={{ scale: 1.05 }}
               className="text-2xl font-bold bg-gradient-to-r from-teal-300 via-emerald-400 to-cyan-400 bg-clip-text text-transparent mb-4 inline-block"
             >
-              RAWAN.DEV
+              ROWAN.DEV
             </motion.h3>
             <p className="text-gray-400 text-sm leading-relaxed mb-6">
               Building digital experiences that make a difference. Passionate about clean code and beautiful interfaces.
@@ -128,7 +128,7 @@ const Footer = () => {
         {/* Bottom Bar */}
         <div className="border-t border-slate-800/50 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-gray-500 text-sm flex items-center gap-1.5">
-            © {currentYear} Rawan Mostafa. Crafted with{' '}
+            © {currentYear} Rowan Mostafa. Crafted with{' '}
             <motion.span
               animate={{ scale: [1, 1.2, 1] }}
               transition={{ duration: 1.5, repeat: Infinity }}

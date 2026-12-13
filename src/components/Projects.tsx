@@ -266,6 +266,61 @@ const Projects = () => {
 
   const projects: Project[] = [
     {
+      title: 'Demeter Green Earth',
+      description:
+        'Website and back-end API for an Egyptian exporter of IQF fruits and vegetables. ASP.NET Core 9 API with clean architecture, 24 REST controllers, JWT with Google and LinkedIn sign-in, role-based access and xUnit tests.',
+      tags: ['Next.js', 'TypeScript', 'ASP.NET Core', 'EF Core', 'SQL Server'],
+      gradient: 'from-emerald-500 to-lime-500',
+      category: 'Platforms',
+      link: 'https://green-earth-lemon.vercel.app/',
+      github: 'https://github.com/ronymostafa2005/green-EARTH-backend',
+      color: '#22c55e',
+    },
+    {
+      title: 'Boating.sa',
+      description:
+        'Bilingual (Arabic RTL / English) yacht and boat booking platform for Jeddah: 12 pages, next-intl routing, Sanity CMS content and Bókun bookings with Mada and Apple Pay.',
+      tags: ['Next.js', 'TypeScript', 'Sanity CMS', 'i18n / RTL', 'Bókun'],
+      gradient: 'from-sky-500 to-cyan-400',
+      category: 'Platforms',
+      link: '#',
+      github: 'https://github.com/ronymostafa2005/boating-project',
+      color: '#0ea5e9',
+    },
+    {
+      title: 'Gogi — AI Digital Menu',
+      description:
+        'Mobile-first smart menu for a restaurant in Maadi with an AI food assistant: dish recommendations, smart combos and an order summary.',
+      tags: ['Next.js 16', 'React 19', 'TypeScript', 'Tailwind CSS v4', 'AI'],
+      gradient: 'from-orange-400 to-rose-500',
+      category: 'Web Apps',
+      link: 'https://gogi-eight.vercel.app/',
+      github: 'https://github.com/ronymostafa2005/Gogi',
+      color: '#f97316',
+    },
+    {
+      title: 'Devices Store (MERN)',
+      description:
+        'Full-stack store: Node.js/Express REST API with MongoDB, JWT auth and bcrypt hashing, and a React 19 front end with TanStack Query and 3D product views.',
+      tags: ['Node.js', 'Express', 'MongoDB', 'React', 'Three.js'],
+      gradient: 'from-violet-500 to-cyan-500',
+      category: 'E-Commerce',
+      link: '#',
+      github: 'https://github.com/ronymostafa2005/backend--Devices-web',
+      color: '#8b5cf6',
+    },
+    {
+      title: 'B2B. Studio',
+      description:
+        'Showcase site for a marketing, media and software studio, with 3D scenes, Upstash Redis and Vercel Blob storage.',
+      tags: ['Next.js', 'Three.js', 'TypeScript', 'Upstash Redis'],
+      gradient: 'from-slate-600 to-teal-500',
+      category: 'Web Apps',
+      link: 'https://b2-b-rouge.vercel.app/',
+      github: 'https://github.com/ronymostafa2005/B2B',
+      color: '#14b8a6',
+    },
+    {
       title: 'VENOM Agency',
       description:
         'Dark, bold creative agency website with immersive motion design, animated hero section, services showcase, gallery, and a multi-language (EN/AR) experience.',
@@ -299,14 +354,14 @@ const Projects = () => {
       color: '#34d399',
     },
     {
-      title: 'منصة الإسلام الشاملة',
+      title: 'SERA — Islamic Platform',
       description:
-        'A comprehensive platform for Islamic knowledge with an AI chatbot for verifying Hadiths. Features real-time verification and extensive database integration.',
+        'Quran recitations, prophets\' stories, lectures and an AI assistant for checking Hadiths, built on the Gemini API. Bilingual Arabic / English.',
       tags: ['React.js', 'Next.js', 'AI Chatbot', 'TypeScript', 'Tailwind CSS'],
       gradient: 'from-blue-500 to-cyan-500',
       category: 'Platforms',
       link: 'https://seraanabyy.vercel.app/',
-      github: 'https://github.com/ronymostafa2005',
+      github: 'https://github.com/ronymostafa2005/SERA',
       color: '#14b8a6',
     },
     {

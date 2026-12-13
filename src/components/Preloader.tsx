@@ -20,7 +20,7 @@ const Preloader = () => {
     return () => clearInterval(interval);
   }, []);
 
-  const name = 'RAWAN';
+  const name = 'ROWAN';
   const subtitle = 'Front-End Developer';
 
   return (

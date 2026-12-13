@@ -69,7 +69,7 @@ const Contact = () => {
   // add your real URLs and they appear automatically.
   const socialLinks = [
     { icon: FaGithub, href: 'https://github.com/ronymostafa2005', label: 'GitHub' },
-    { icon: FaLinkedin, href: '', label: 'LinkedIn' }, // TODO: add real LinkedIn URL
+    { icon: FaLinkedin, href: 'https://www.linkedin.com/in/rowan-mostafa-547038302/', label: 'LinkedIn' },
     { icon: FaEnvelope, href: 'mailto:rowan.mostafa2005@gmail.com', label: 'Email' },
   ].filter((s) => s.href);
 

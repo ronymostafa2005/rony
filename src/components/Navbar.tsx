@@ -69,7 +69,7 @@ const Navbar = () => {
           >
             <Icon3D name="Rocket" size={26} float />
             <span className="text-xl md:text-2xl font-bold bg-gradient-to-r from-teal-300 via-emerald-400 to-cyan-400 bg-clip-text text-transparent">
-              RAWAN MOSTAFA
+              ROWAN MOSTAFA
             </span>
           </motion.a>
 

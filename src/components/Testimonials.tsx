@@ -11,7 +11,7 @@ import TextDecode from './ui/TextDecode';
 const testimonials = [
   {
     quote:
-      'Rawan delivered our dashboard ahead of schedule — clean components, thoughtful UX details and zero regression bugs across releases.',
+      'Rowan delivered our dashboard ahead of schedule — clean components, thoughtful UX details and zero regression bugs across releases.',
     name: 'Team Lead',
     role: 'MDARJ',
     placeholder: true,

@@ -96,7 +96,7 @@ const About = () => {
   // Typing effect for code
   const codeLines = [
     { prefix: 'const', keyword: ' developer', op: ' = {', delay: 0 },
-    { prefix: '  name:', value: ' "Rawan Mostafa"', comma: ',', delay: 0.5 },
+    { prefix: '  name:', value: ' "Rowan Mostafa"', comma: ',', delay: 0.5 },
     { prefix: '  role:', value: ' "Front-End Developer"', comma: ',', delay: 1 },
     { prefix: '  experience:', value: ' "3+ years"', comma: ',', delay: 1.5 },
     { prefix: '  skills:', value: ' ["React.js", "Next.js", "TypeScript"]', comma: ',', delay: 2 },

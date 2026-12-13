@@ -1,6 +1,7 @@
 import { motion, useScroll, useTransform } from 'framer-motion';
 import { useInView } from 'framer-motion';
 import { useRef } from 'react';
+import { FaGraduationCap } from 'react-icons/fa';
 import Icon3D from './ui/Icon3D';
 import TextDecode from './ui/TextDecode';
 
@@ -18,72 +19,97 @@ const Experience = () => {
 
   const experiences = [
     {
-company: 'GoStack Solution',
-position: 'Front-End Developer',
-period: '2026 · 6 Months',
-location: 'Cairo, Egypt',
-description: [
-'Developed and maintained multi-tenant web applications using modern front-end technologies',
-'Built cross-platform mobile applications using React Native',
-'Developed an LMS (Learning Management System) application for educational platforms',
-'Contributed to Nota, a legal services mobile application for lawyers',
-],
-tags: ['React.js', 'React Native', 'Next.js', 'TypeScript', 'Multi-Tenant'],
-color: 'from-cyan-500 to-blue-500',
-dotColor: '#06b6d4',
-},
-
+      company: 'Vision Creation',
+      position: 'Full-Stack Developer',
+      period: 'Nov 2026 - Present · Full-time',
+      location: 'Maadi, Cairo, Egypt',
+      description: [
+        'Building and maintaining full-stack web applications with React.js, Next.js and TypeScript on the front end and Node.js services on the back end',
+        'Turning requirements into software designs, REST API integrations and reusable, typed UI components',
+      ],
+      tags: ['React.js', 'Next.js', 'TypeScript', 'Node.js', 'Full-Stack'],
+      color: 'from-teal-400 to-emerald-500',
+      dotColor: '#2dd4bf',
+    },
     {
-      company: 'MDARJ',
+      company: 'Blink',
+      position: 'Full-Stack Developer',
+      period: 'Nov 2026 - Present · Part-time',
+      location: 'Remote · Cairo, Egypt',
+      description: [
+        'Developing full-stack features for web applications with React.js, Next.js and TypeScript',
+        'Working with a distributed team on API integration, code reviews and releases',
+      ],
+      tags: ['React.js', 'Next.js', 'TypeScript', 'REST API'],
+      color: 'from-cyan-400 to-teal-500',
+      dotColor: '#22d3ee',
+    },
+    {
+      company: 'GoStack Solutions',
       position: 'Front-End Developer',
-      period: '2025 - Present',
+      period: 'Jul 2026 - Nov 2026 · Full-time',
       location: 'Cairo, Egypt',
       description: [
-        'Working on multiple React.js and Next.js projects for web applications and dashboards',
+        'Developed and maintained multi-tenant web applications, where each tenant has its own data, branding and permissions',
+        'Built cross-platform mobile applications with React Native',
+        'Worked on an LMS (Learning Management System) for educational platforms',
+        'Worked on Nota, a legal services mobile application for lawyers',
+      ],
+      tags: ['React.js', 'React Native', 'Next.js', 'TypeScript', 'Multi-Tenant'],
+      color: 'from-cyan-500 to-blue-500',
+      dotColor: '#06b6d4',
+    },
+    {
+      company: 'Freelance',
+      position: 'Full-Stack Developer',
+      period: 'Mar 2025 - Nov 2026',
+      location: 'Remote · clients in Egypt and Saudi Arabia',
+      description: [
+        'Demeter Green Earth API: ASP.NET Core 9 with clean architecture, 24 REST controllers, EF Core + SQL Server, MediatR and FluentValidation',
+        'JWT with Google and LinkedIn sign-in, role- and permission-based access, Hangfire jobs, Serilog logging and xUnit tests',
+        'Client sites in Next.js and TypeScript: Boating.sa (bilingual yacht booking in Jeddah), Demeter Green Earth, Gogi and B2B.',
+      ],
+      tags: ['ASP.NET Core', 'C#', 'SQL Server', 'Next.js', 'TypeScript'],
+      color: 'from-emerald-400 to-cyan-500',
+      dotColor: '#34d399',
+    },
+    {
+      company: 'MDARJ',
+      position: 'Front-End Developer (React.js / Next.js)',
+      period: 'Jan 2025 - Nov 2026',
+      location: 'Cairo, Egypt',
+      description: [
+        'Worked on multiple React.js and Next.js SaaS web applications and dashboards',
         'Developed a comprehensive platform with a chatbot for correcting Hadiths',
         'Built an interactive web application for the Ministry of Hajj coordination',
         'Developed a dynamic web platform for internal management',
       ],
-      tags: ['React.js', 'Next.js', 'TypeScript', 'Tailwind CSS'],
+      tags: ['React.js', 'Next.js', 'TypeScript', 'Redux', 'Tailwind CSS'],
       color: 'from-blue-500 to-cyan-500',
       dotColor: '#14b8a6',
     },
     {
       company: 'Code Plus / My Code',
       position: 'Front-End Developer',
-      period: '2024 - 2025',
-      location: 'Cairo, Egypt',
+      period: 'Jan 2023 - Jan 2025',
+      location: 'Remote (2023), then Cairo, Egypt',
       description: [
-        'Built and maintained React.js projects with interactive UI elements',
-        'Integrated forms, dynamic tables, and charts for dashboards',
-        'Enhanced user experience by following modern UI/UX best practices',
+        'Built responsive React.js applications, analytics dashboards and management systems',
+        'Integrated validated forms, dynamic tables and charts (React Hook Form, Chart.js, Recharts)',
+        'Optimized API calls and load times with lazy loading and code splitting',
       ],
       tags: ['React.js', 'Material-UI', 'Chart.js', 'REST API'],
       color: 'from-emerald-500 to-cyan-500',
       dotColor: '#10b981',
     },
     {
-      company: 'My Code (Remote)',
-      position: 'Front-End Developer',
-      period: '2023 - 2024',
-      location: 'Cairo, Egypt',
-      description: [
-        'Developed responsive web applications using React.js and CSS',
-        'Collaborated with team members to integrate APIs and optimize performance',
-        'Worked on multiple dashboard projects for analytics and management',
-      ],
-      tags: ['React.js', 'CSS3', 'API Integration', 'Responsive'],
-      color: 'from-green-500 to-teal-500',
-      dotColor: '#10b981',
-    },
-    {
       company: 'Startup / Packing',
       position: 'Front-End Developer',
-      period: '2022 - 2023',
+      period: 'Jan 2022 - Jan 2023',
       location: 'Cairo, Egypt',
       description: [
         'Created an e-commerce platform for packaging products and sweets',
-        'Implemented secure payment systems and real-time inventory management',
+        'Implemented the payment gateway, checkout and inventory management with stock alerts',
         'Ensured responsive design and seamless user experience across devices',
       ],
       tags: ['React.js', 'Redux', 'Payment Gateway', 'Bootstrap'],
@@ -266,7 +292,7 @@ dotColor: '#06b6d4',
               className="bg-slate-800/40 backdrop-blur-xl rounded-2xl p-6 border border-slate-700/40 hover:border-green-500/30 transition-all duration-300 group"
             >
               <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-green-500/20 to-teal-500/20 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300">
-                <FaBriefcase className="text-green-400 text-xl" />
+                <FaGraduationCap className="text-green-400 text-xl" />
               </div>
               <h4 className="text-xl font-bold text-white mb-2">Helwan University</h4>
               <p className="text-green-400 font-semibold mb-2">Bachelor of Social Work</p>
@@ -294,7 +320,8 @@ dotColor: '#06b6d4',
           className="mt-12 text-center"
         >
           <motion.a
-            href="/resume"
+            href="/Rowan_Mostafa_CV.pdf"
+            download="Rowan_Mostafa_CV.pdf"
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
             className="inline-flex items-center gap-2 px-8 py-3.5 bg-gradient-to-r from-teal-400 to-emerald-500 rounded-full text-white font-semibold shadow-lg relative overflow-hidden"
