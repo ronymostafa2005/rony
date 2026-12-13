@@ -1,6 +1,5 @@
 import { useEffect, useState } from 'react';
 import Preloader from './components/Preloader';
-import CustomCursor from './components/CustomCursor';
 import ScrollProgress from './components/ScrollProgress';
 import ParticleField from './components/ParticleField';
 import ScrollToTop from './components/ScrollToTop';
@@ -55,7 +54,6 @@ function App() {
   return (
     <>
       <Preloader />
-      <CustomCursor />
       <ScrollProgress />
 
       <div
