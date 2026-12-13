@@ -4,7 +4,6 @@ import { FaChevronDown } from 'react-icons/fa';
 import Icon3D from './ui/Icon3D';
 import { useRef, useState, useEffect } from 'react';
 import { useInView, useReducedMotion } from 'framer-motion';
-import useMagnetic from '../hooks/useMagnetic';
 
 // Animated counter hook
 const useCounter = (end: number, duration: number, start: boolean) => {
@@ -47,7 +46,7 @@ const StatItem = ({
       className="text-center group"
     >
       <div className="relative">
-        <motion.span className="text-3xl md:text-4xl font-bold bg-gradient-to-r from-teal-300 to-emerald-400 bg-clip-text text-transparent">
+        <motion.span className="text-3xl md:text-4xl font-bold bg-gradient-to-r from-blue-400 to-purple-500 bg-clip-text text-transparent">
           {count}
           {suffix}
         </motion.span>
@@ -143,24 +142,6 @@ const DeployTerminal = () => {
   );
 };
 
-// ── Magnetic CTA button wrapper ──
-const MagneticButton = ({ href, className, children, ...rest }: { href: string; className?: string; children: React.ReactNode; [key: string]: unknown }) => {
-  const { ref, x, y } = useMagnetic(0.3, 110);
-  return (
-    <motion.a
-      ref={ref as React.RefObject<HTMLAnchorElement>}
-      href={href}
-      className={className}
-      style={{ x, y }}
-      whileHover={{ scale: 1.05 }}
-      whileTap={{ scale: 0.95 }}
-      {...rest}
-    >
-      {children}
-    </motion.a>
-  );
-};
-
 const Hero = () => {
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true });
@@ -186,9 +167,9 @@ const Hero = () => {
     },
     {
       icon: <Icon3D devicon="linkedin/linkedin-original" size={16} />,
-      href: '#',
+      href: 'https://www.linkedin.com/in/rowan-mostafa-547038302/',
       label: 'LinkedIn',
-    }, // TODO: real LinkedIn URL
+    },
     {
       icon: <Icon3D name="Envelope" size={16} />,
       href: 'mailto:rowan.mostafa2005@gmail.com',
@@ -204,7 +185,7 @@ const Hero = () => {
   ];
 
   const greeting = "Hi, I'm";
-  const fullName = 'Rawan Mostafa';
+  const fullName = 'Rowan Mostafa';
 
   return (
     <section
@@ -217,7 +198,7 @@ const Hero = () => {
         <motion.div
           className="absolute top-1/4 -left-20 w-96 h-96 rounded-full"
           style={{
-            background: 'radial-gradient(circle, rgba(34, 211, 238, 0.08) 0%, transparent 70%)',
+            background: 'radial-gradient(circle, rgba(59, 130, 246, 0.08) 0%, transparent 70%)',
           }}
           animate={{ x: [0, 50, 0], y: [0, -30, 0], scale: [1, 1.2, 1] }}
           transition={{ duration: 12, repeat: Infinity, ease: 'easeInOut' }}
@@ -225,7 +206,7 @@ const Hero = () => {
         <motion.div
           className="absolute bottom-1/4 -right-20 w-[500px] h-[500px] rounded-full"
           style={{
-            background: 'radial-gradient(circle, rgba(52, 211, 153, 0.08) 0%, transparent 70%)',
+            background: 'radial-gradient(circle, rgba(139, 92, 246, 0.08) 0%, transparent 70%)',
           }}
           animate={{ x: [0, -40, 0], y: [0, 40, 0], scale: [1, 1.3, 1] }}
           transition={{ duration: 15, repeat: Infinity, ease: 'easeInOut' }}
@@ -233,7 +214,7 @@ const Hero = () => {
         <motion.div
           className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] rounded-full"
           style={{
-            background: 'radial-gradient(circle, rgba(103, 232, 249, 0.05) 0%, transparent 70%)',
+            background: 'radial-gradient(circle, rgba(236, 72, 153, 0.05) 0%, transparent 70%)',
           }}
           animate={{ scale: [1, 1.1, 1], opacity: [0.5, 0.8, 0.5] }}
           transition={{ duration: 8, repeat: Infinity, ease: 'easeInOut' }}
@@ -267,7 +248,7 @@ const Hero = () => {
                       delay: 0.3 + i * 0.04,
                       ease: [0.16, 1, 0.3, 1],
                     }}
-                    className="inline-block bg-gradient-to-r from-teal-300 via-emerald-400 to-cyan-400 bg-clip-text text-transparent"
+                    className="inline-block bg-gradient-to-r from-blue-400 via-purple-500 to-pink-500 bg-clip-text text-transparent"
                     style={{ minWidth: letter === ' ' ? '0.3em' : 'auto' }}
                   >
                     {letter === ' ' ? '\u00A0' : letter}
@@ -283,7 +264,7 @@ const Hero = () => {
               transition={{ delay: 0.8, duration: 0.5 }}
               className="mb-2"
             >
-              <span className="inline-flex items-center gap-2 bg-gradient-to-r from-blue-500/10 to-purple-500/10 border border-teal-500/20 rounded-full px-4 py-1.5 text-teal-300 text-sm font-medium">
+              <span className="inline-flex items-center gap-2 bg-gradient-to-r from-blue-500/10 to-purple-500/10 border border-blue-500/20 rounded-full px-4 py-1.5 text-blue-400 text-sm font-medium">
                 <span className="w-2 h-2 rounded-full bg-green-400 animate-pulse" />
                 Available for opportunities
               </span>
@@ -298,13 +279,13 @@ const Hero = () => {
             >
               <TypeAnimation
                 sequence={[
-                  'Front-End Developer',
+                  'Full-Stack Developer',
                   2000,
-                  'React.js Specialist',
+                  'React.js & Next.js',
                   2000,
-                  'Next.js Expert',
+                  'ASP.NET Core & Node.js',
                   2000,
-                  'UI/UX Enthusiast',
+                  'Bilingual AR/EN Web Apps',
                   2000,
                 ]}
                 wrapper="span"
@@ -321,39 +302,31 @@ const Hero = () => {
               transition={{ delay: 1.2 }}
               className="text-gray-400 max-w-xl mb-8 text-lg leading-relaxed"
             >
-              I build exceptional digital experiences that are fast, accessible, visually appealing,
-              and responsive. Specializing in React.js & Next.js.
+              I build fast, accessible, bilingual (Arabic / English) web apps with React, Next.js and
+              TypeScript, and the APIs behind them with ASP.NET Core and Node.js.
             </motion.p>
 
-            {/* CTA Buttons — magnetic */}
+            {/* CTA Buttons — static (no magnetic pull, scale, shimmer or bounce) */}
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               animate={isInView ? { opacity: 1, y: 0 } : {}}
               transition={{ delay: 1.4 }}
               className="flex flex-col sm:flex-row gap-4 mb-8 justify-center lg:justify-start"
             >
-              <MagneticButton
+              <a
                 href="#projects"
-                className="group relative px-8 py-3.5 bg-gradient-to-r from-teal-400 to-emerald-500 rounded-full text-white font-semibold shadow-lg overflow-hidden"
+                className="px-8 py-3.5 bg-gradient-to-r from-blue-500 to-purple-600 rounded-full text-white font-semibold shadow-lg hover:from-blue-400 hover:to-purple-500 transition-colors duration-300 text-center"
               >
-                <span className="relative z-10 inline-block py-1">View My Work</span>
-                {/* Shimmer effect */}
-                <motion.div
-                  className="absolute inset-0 bg-gradient-to-r from-transparent via-white/20 to-transparent"
-                  initial={{ x: '-100%' }}
-                  animate={{ x: '200%' }}
-                  transition={{ duration: 2.5, repeat: Infinity, repeatDelay: 3 }}
-                />
-              </MagneticButton>
-              <MagneticButton
-                href="/resume"
-                className="group px-8 py-3.5 border-2 border-slate-600 rounded-full text-gray-300 font-semibold hover:border-teal-500/50 hover:text-white transition-colors duration-300 flex items-center justify-center gap-2"
+                <span className="inline-block py-1">View My Work</span>
+              </a>
+              <a
+                href="/Rowan_Mostafa_CV.pdf"
+                download="Rowan_Mostafa_CV.pdf"
+                className="px-8 py-3.5 border-2 border-slate-600 rounded-full text-gray-300 font-semibold hover:border-blue-500/50 hover:text-white transition-colors duration-300 flex items-center justify-center gap-2"
               >
-                <span className="inline-block group-hover:animate-bounce">
-                  <Icon3D name="Page facing up" size={18} />
-                </span>
+                <Icon3D name="Page facing up" size={18} />
                 Download CV
-              </MagneticButton>
+              </a>
             </motion.div>
 
             {/* Social Links */}
@@ -375,9 +348,9 @@ const Hero = () => {
                   initial={{ opacity: 0, y: 20 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ delay: 1.6 + index * 0.1 }}
-                  className="w-11 h-11 rounded-full bg-slate-800/60 border border-slate-700 flex items-center justify-center text-gray-400 hover:text-white hover:border-teal-500/50 hover:bg-teal-500/10 transition-all duration-300"
+                  className="w-11 h-11 rounded-full bg-slate-800/60 border border-slate-700 flex items-center justify-center text-gray-400 hover:text-white hover:border-blue-500/50 hover:bg-blue-500/10 transition-all duration-300"
                 >
-                  <social.icon />
+                  {social.icon}
                 </motion.a>
               ))}
             </motion.div>
@@ -395,9 +368,9 @@ const Hero = () => {
               <motion.div
                 animate={{
                   boxShadow: [
-                    '0 0 30px rgba(34, 211, 238, 0.3)',
-                    '0 0 60px rgba(52, 211, 153, 0.4)',
-                    '0 0 30px rgba(34, 211, 238, 0.3)',
+                    '0 0 30px rgba(59, 130, 246, 0.3)',
+                    '0 0 60px rgba(139, 92, 246, 0.4)',
+                    '0 0 30px rgba(59, 130, 246, 0.3)',
                   ],
                 }}
                 transition={{ duration: 4, repeat: Infinity }}
@@ -410,11 +383,11 @@ const Hero = () => {
                   transformStyle: 'preserve-3d',
                   transformPerspective: 600,
                 }}
-                className="w-48 h-48 md:w-64 md:h-64 rounded-full bg-gradient-to-br from-teal-500 via-emerald-500 to-cyan-400 p-1 relative z-10"
+                className="w-48 h-48 md:w-64 md:h-64 rounded-full bg-gradient-to-br from-blue-500 via-purple-600 to-pink-500 p-1 relative z-10"
               >
                 <img
                   src="/WhatsApp Image 2026-02-03 at 2.09.58 AM.jpeg"
-                  alt="Rawan Mostafa — Front-End Developer"
+                  alt="Rowan Mostafa — Full-Stack Developer"
                   className="w-full h-full rounded-full object-cover"
                 />
               </motion.div>
@@ -423,7 +396,7 @@ const Hero = () => {
               <motion.div
                 animate={{ rotate: 360 }}
                 transition={{ duration: 20, repeat: Infinity, ease: 'linear' }}
-                className="absolute inset-0 rounded-full border-2 border-dashed border-teal-500/20 scale-[1.15]"
+                className="absolute inset-0 rounded-full border-2 border-dashed border-blue-500/20 scale-[1.15]"
               />
 
               {/* Deploy Terminal Card */}
@@ -446,9 +419,9 @@ const Hero = () => {
                 <motion.div
                   animate={{ y: [0, -6, 0] }}
                   transition={{ duration: 2.5, repeat: Infinity, ease: 'easeInOut', delay: 0.5 }}
-                  className="bg-gradient-to-br from-blue-500/20 to-purple-600/20 backdrop-blur-xl rounded-xl p-3 border border-teal-500/30 text-center"
+                  className="bg-gradient-to-br from-blue-500/20 to-purple-600/20 backdrop-blur-xl rounded-xl p-3 border border-blue-500/30 text-center"
                 >
-                  <span className="text-2xl font-bold bg-gradient-to-r from-teal-300 to-emerald-400 bg-clip-text text-transparent block leading-6">
+                  <span className="text-2xl font-bold bg-gradient-to-r from-blue-400 to-purple-500 bg-clip-text text-transparent block leading-6">
                     3+
                   </span>
                   <p className="text-gray-400 text-xs">Years Exp.</p>
