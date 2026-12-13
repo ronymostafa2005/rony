@@ -21,7 +21,7 @@ const Preloader = () => {
   }, []);
 
   const name = 'ROWAN';
-  const subtitle = 'Front-End Developer';
+  const subtitle = 'Full-Stack Developer';
 
   return (
     <AnimatePresence>
