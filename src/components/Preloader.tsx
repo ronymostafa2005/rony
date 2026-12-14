@@ -21,7 +21,7 @@ const Preloader = () => {
   }, []);
 
   const name = 'ROWAN';
-  const subtitle = 'Full-Stack Developer';
+  const titles = ['Full-Stack Developer', 'Software Engineer'];
 
   return (
     <AnimatePresence>
@@ -117,9 +117,11 @@ const Preloader = () => {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 1.2, duration: 0.6 }}
-            className="text-gray-400 text-lg sm:text-xl tracking-[0.3em] uppercase mb-12 relative z-10"
+            className="text-gray-400 text-lg sm:text-xl tracking-[0.3em] uppercase mb-12 relative z-10 flex flex-col lg:flex-row items-center gap-y-2 lg:gap-x-5 text-center"
           >
-            {subtitle}
+            <span>{titles[0]}</span>
+            <span className="hidden lg:inline text-indigo-400" aria-hidden="true">·</span>
+            <span>{titles[1]}</span>
           </motion.p>
 
           {/* Progress Bar */}
