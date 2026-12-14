@@ -145,7 +145,7 @@ export const projects = [
 
 export const education = [
   {
-    institution: 'Black Hours Academy',
+    institution: 'Black Horse Courses',
     credential: 'Front-End Developer Course',
     period: 'Mar 2022 — Mar 2023',
     highlight: true,
