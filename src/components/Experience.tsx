@@ -305,7 +305,7 @@ const Experience = () => {
               <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-blue-500/20 to-purple-500/20 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300">
                 <Icon3D name="Laptop" size={24} />
               </div>
-              <h4 className="text-xl font-bold text-white mb-2">Black Hours Academy</h4>
+              <h4 className="text-xl font-bold text-white mb-2">Black Horse Courses</h4>
               <p className="text-blue-400 font-semibold mb-2">Front-End Developer Course</p>
               <p className="text-gray-400 text-sm">Mar 2022 - Mar 2023 | Cairo, Egypt</p>
             </motion.div>

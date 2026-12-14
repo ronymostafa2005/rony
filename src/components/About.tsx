@@ -232,7 +232,7 @@ const About = () => {
               </p>
               <p className="text-gray-300 text-lg leading-relaxed">
                 My journey started at{' '}
-                <span className="text-purple-400 font-semibold">Black Hours Academy</span>, and since
+                <span className="text-purple-400 font-semibold">Black Horse Courses</span>, and since
                 then I've worked with various companies delivering solutions that exceed
                 expectations. I specialize in{' '}
                 <span className="text-blue-400 font-semibold">React.js</span>,{' '}
